@@ -1,0 +1,41 @@
+{
+  "title": "Cyrillic",
+  "intro": [
+    "<b>TODO</b>"
+  ],
+  "cards": [
+    {"letter":"А а","english":"a","ipa":"a","name":"a","notes":""},
+    {"letter":"Б б","english":"b","ipa":"b","name":"be","notes":""},
+    {"letter":"В в","english":"v","ipa":"v","name":"ve","notes":""},
+    {"letter":"Г г","english":"g","ipa":"ɡ","name":"ge","notes":""},
+    {"letter":"Д д","english":"d","ipa":"d","name":"de","notes":""},
+    {"letter":"Е е","english":"ye","ipa":"je","name":"ye","notes":""},
+    {"letter":"Ё ё","english":"yo","ipa":"jo","name":"yo","notes":""},
+    {"letter":"Ж ж","english":"zh","ipa":"ʐ","name":"zhe","notes":""},
+    {"letter":"З з","english":"z","ipa":"z","name":"ze","notes":""},
+    {"letter":"И и","english":"i","ipa":"i","name":"i","notes":""},
+    {"letter":"Й й","english":"y","ipa":"j","name":"short i","notes":""},
+    {"letter":"К к","english":"k","ipa":"k","name":"ka","notes":""},
+    {"letter":"Л л","english":"l","ipa":"l","name":"el","notes":""},
+    {"letter":"М м","english":"m","ipa":"m","name":"em","notes":""},
+    {"letter":"Н н","english":"n","ipa":"n","name":"en","notes":""},
+    {"letter":"О о","english":"o","ipa":"o","name":"o","notes":""},
+    {"letter":"П п","english":"p","ipa":"p","name":"pe","notes":""},
+    {"letter":"Р р","english":"r","ipa":"r","name":"er","notes":""},
+    {"letter":"С с","english":"s","ipa":"s","name":"es","notes":""},
+    {"letter":"Т т","english":"t","ipa":"t","name":"te","notes":""},
+    {"letter":"У у","english":"u","ipa":"u","name":"u","notes":""},
+    {"letter":"Ф ф","english":"f","ipa":"f","name":"ef","notes":""},
+    {"letter":"Х х","english":"kh","ipa":"x","name":"kha","notes":""},
+    {"letter":"Ц ц","english":"ts","ipa":"ts","name":"tse","notes":""},
+    {"letter":"Ч ч","english":"ch","ipa":"tɕ","name":"che","notes":""},
+    {"letter":"Ш ш","english":"sh","ipa":"ʂ","name":"sha","notes":""},
+    {"letter":"Щ щ","english":"shch","ipa":"ɕː","name":"shcha","notes":""},
+    {"letter":"Ъ ъ","english":"\" (hard sign)","ipa":"–","name":"hard sign","notes":""},
+    {"letter":"Ы ы","english":"y","ipa":"ɨ","name":"yery","notes":""},
+    {"letter":"Ь ь","english":"' (soft sign)","ipa":"ʲ","name":"soft sign","notes":""},
+    {"letter":"Э э","english":"e","ipa":"ɛ","name":"e","notes":""},
+    {"letter":"Ю ю","english":"yu","ipa":"ju","name":"yu","notes":""},
+    {"letter":"Я я","english":"ya","ipa":"ja","name":"ya","notes":""}
+  ]
+}
