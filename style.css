@@ -99,6 +99,6 @@ button, a.button {
   border-color: #4fca72;
 }
 
-#review, #done {
+#review, #done, #groupDone { /* hidden elements list*/
   display: none;
 }

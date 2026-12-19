@@ -7,8 +7,10 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <p><a id="back" href="index.html">Back</a></p>
+  <p><a id="back" href="index.html">Return to introduction</a></p>
   <p id="counter">Loading...</p>
+
+  <p>Learn in groups of: <input id="n" type="number" min="1" style="width:4em"></p>
 
   <div id="card">
     <p id="letter"></p>
@@ -29,6 +31,12 @@
   <div id="review">
     <p>Missed <span id="missedCount"></span>. Continue reviewing?</p>
     <button id="continue">Continue</button> 
+  </div>
+
+  <div id="groupDone">
+    <p>Learned <span id="total"></span> characters</p>
+    <button id="repeat">Repeat</button>
+    <button id="nextGroup">Next group</button>
   </div>
 
   <div id="done">

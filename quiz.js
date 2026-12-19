@@ -1,10 +1,13 @@
 const params = new URLSearchParams(location.search);
 const script = params.get("script");
 
+const groupSize = Math.max(1, parseInt(params.get("n")) || 10); // default 10
+let pool = [];
+let group = [];
+let start = 0;
 let cards = [];
 let missed = [];
 let current = 0;
-
 const card = document.getElementById("card");
 const answer = document.getElementById("answer");
 
@@ -13,9 +16,21 @@ document.getElementById("back").href = "intro.html?script=" + script;
 fetch(`data/${script}.json`)
   .then(function (response) { return response.json(); })
   .then(function (data) {
-    cards = shuffle(data.cards);
-    showCard();
+  pool = shuffle(data.cards);
+  nextGroup();
   });
+
+function nextGroup() {
+  group = pool.slice(start, start + groupSize);
+  start += groupSize;
+  startGroup();
+}
+
+function startGroup() {
+  cards = shuffle(group.slice());
+  current = 0;
+  showCard();
+}
 
 function shuffle(list) {
   for (let i = list.length - 1; i > 0; i--) {
@@ -29,7 +44,8 @@ function shuffle(list) {
 
 function showCard() {
   const c = cards[current];
-  document.getElementById("counter").textContent = (current + 1) + " / " + cards.length;
+  document.getElementById("counter").textContent = 
+    `${current + 1} / ${cards.length}  (total ${start - group.length} / ${pool.length} learned)`
   document.getElementById("letter").textContent = c.letter;
   document.getElementById("english").textContent = c.english;
   document.getElementById("ipa").textContent = "/" + c.ipa + "/";
@@ -54,7 +70,9 @@ function nextCard(knewIt) {
 
   if (current == cards.length) {
     if (missed.length == 0) {
-      finish();
+      hideQuiz();
+      document.getElementById("total").textContent = start + " / " + pool.length;
+      document.getElementById("groupDone").style.display = "block";
       return;
     }
     // go again with only the ones you didn't know
@@ -103,3 +121,25 @@ document.addEventListener("keydown", function (e) {
   if (e.key == "ArrowRight") nextCard(true);
   if (e.key == "ArrowLeft") nextCard(false);
 });
+
+document.getElementById("n").value = groupSize;
+document.getElementById("n").onchange = function () {
+  params.set("n", this.value);
+  location.search = params.toString();
+};
+
+
+document.getElementById("repeat").onclick = function () {
+  document.getElementById("groupDone").style.display = "none";
+  showQuiz();
+  startGroup();
+};
+document.getElementById("nextGroup").onclick = function () {
+  document.getElementById("groupDone").style.display = "none";
+  if (start >= pool.length) {
+    finish();
+  } else {
+    showQuiz();
+    nextGroup();
+  }
+};
