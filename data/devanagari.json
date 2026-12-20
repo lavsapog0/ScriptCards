@@ -1,5 +1,5 @@
 {
-  "title": "Devanagari",
+  "title": "Dēvanāgarī",
   "intro": [
     "This script (with a focus on Hindi) writes words as consonants sharing a long horizontal bar with vowels indicated by a marker on the consonant (<b>ा</b>, <b>ि</b>, <b>ी</b>, <b>ु</b>, <b>ू</b>, <b>ृ</b>, <b>े</b>, <b>ै</b>, <b>ो</b>, <b>ौ</b>).", 
     "Example passage: <p style=\"text-align: center;margin-top: 20px;\">\"We are going for a walk on the beach this evening.\"</p>",
@@ -9,19 +9,21 @@
     "Vowels on their own (without a consonant) have their own letter forms. This occurs when a word starts with a vowel or when a vowel follows another vowel). For example, <b>अ</b> is short \"a\", <b>ए</b> is \"e\", and <b>इ</b> is short \"i\". Some vowel letters look like another vowel letter but modified. For example, <b>आ</b> is long \"ā\", <b>ऐ</b> is \"ai\", and <b>ई</b> is long \"ī\". Additionally, as you may have noticed, many vowels have a short and long form.",
     "Conversely, to write a consonant without a vowel sound, a <b>्</b> sign called a <i>virama</i> (aka <i>halant</i>) is added (e.g., <b>क्</b> is just \"k\") though this sign isn't very common.", 
     "Hindi drops a consonant's inherent \"a\" sound in many contexts. The most common of which is when ending a word (e.g., <b>नमक</b> is \"namak\" meaning salt, not \"namaka\"). Sometimes it is dropped in the middle of words such as <b>देवनागरी</b> which is \"dēvnāgrī\" as opposed to \"dēvanāgarī\".",
-    "There is another 'vowel', <b>ऋ</b> (matra: <b>ृ</b>), that was used in Sanskrit (an ancient language from which Hindi and Devanagari originate) that sounded like an \"r\" though it is most commonly pronounced as \"ri\" in Hindi (e.g., <b>कृपा</b> is kripā. It features <b>कृ</b> which is \"k\" with the <b>ृ</b> matra)"
+    "There is another 'vowel', <b>ऋ</b> (matra: <b>ृ</b>), that was used in Sanskrit (an ancient language from which Hindi and Dēvanāgarī originate) that sounded like an \"r\" though it is most commonly pronounced as \"ri\" in Hindi (e.g., <b>कृपा</b> is kripā. It features <b>कृ</b> which is \"k\" with the <b>ृ</b> matra)",
+    "To clarify, the implicit \"a\" in Dēvanāgarī letters is realised as a schwa (/ə/) in Hindi and the aforementioned process whereby a consonant's inherent \"a\" gets dropped is most commonly referred to as <i>schwa deletion</i>. Supposedly (according to Wiktionary), the schwa used is phonetically [ɐ], though I less commnonly found it transcribed as such.",
+    "<i>Romanagari</i> (Romanisation + Dēvanāgarī) is the name given to the standards by which to transliterate Hindi into Latin letters. These notes follow the <i>ISO 15919</i> standard."
   ],
   "cards": [
     {"letter": "अ", "english": "a", "ipa": "ə", "name": "", "notes": ""},
     {"letter": "आ", "english": "ā", "ipa": "aː", "name": "", "notes": ""},
-    {"letter": "इ", "english": "i", "ipa": "ɪ", "name": "", "notes": ""},
+    {"letter": "इ", "english": "i", "ipa": "ɪ, i", "name": "", "notes": ""},
     {"letter": "ई", "english": "ī", "ipa": "iː", "name": "", "notes": ""},
     {"letter": "उ", "english": "u", "ipa": "ʊ", "name": "", "notes": ""},
     {"letter": "ऊ", "english": "ū", "ipa": "uː", "name": "", "notes": ""},
-    {"letter": "ऋ", "english": "ṛ / ri", "ipa": "ɾɪ", "name": "", "notes": "Usually pronounced ri in Hindi. Mostly found in Sanskrit loanwords."},
-    {"letter": "ए", "english": "e", "ipa": "eː", "name": "", "notes": ""},
+    {"letter": "ऋ", "english": "r̥", "ipa": "ɾiː", "name": "", "notes": "Usually pronounced ri in Hindi. Mostly found in Sanskrit loanwords."},
+    {"letter": "ए", "english": "ē", "ipa": "eː", "name": "", "notes": ""},
     {"letter": "ऐ", "english": "ai", "ipa": "ɛː", "name": "", "notes": ""},
-    {"letter": "ओ", "english": "o", "ipa": "oː", "name": "", "notes": ""},
+    {"letter": "ओ", "english": "ō", "ipa": "oː", "name": "", "notes": ""},
     {"letter": "औ", "english": "au", "ipa": "ɔː", "name": "", "notes": ""},
 
     {"letter": "क", "english": "ka", "ipa": "kə", "name": "", "notes": ""},
@@ -30,22 +32,22 @@
     {"letter": "घ", "english": "gha", "ipa": "ɡʱə", "name": "", "notes": ""},
     {"letter": "ङ", "english": "ṅa", "ipa": "ŋə", "name": "", "notes": ""},
 
-    {"letter": "च", "english": "cha", "ipa": "tʃə", "name": "", "notes": ""},
-    {"letter": "छ", "english": "chha", "ipa": "tʃʰə", "name": "", "notes": ""},
-    {"letter": "ज", "english": "ja", "ipa": "dʒə", "name": "", "notes": ""},
-    {"letter": "झ", "english": "jha", "ipa": "dʒʱə", "name": "", "notes": ""},
-    {"letter": "ञ", "english": "ña", "ipa": "ɲə", "name": "", "notes": ""},
+    {"letter": "च", "english": "ca", "ipa": "t͡ʃə", "name": "", "notes": ""},
+    {"letter": "छ", "english": "cha", "ipa": "t͡ʃʰə", "name": "", "notes": ""},
+    {"letter": "ज", "english": "ja", "ipa": "d͡ʒə", "name": "", "notes": ""},
+    {"letter": "झ", "english": "jha", "ipa": "d͡ʒʱə", "name": "", "notes": ""},
+    {"letter": "ञ", "english": "ña", "ipa": "ɲə", "name": "", "notes": "/njə/ according to Wiktionary though probably realised as [ɲə]"},
 
     {"letter": "ट", "english": "ṭa", "ipa": "ʈə", "name": "", "notes": ""},
     {"letter": "ठ", "english": "ṭha", "ipa": "ʈʰə", "name": "", "notes": ""},
     {"letter": "ड", "english": "ḍa", "ipa": "ɖə", "name": "", "notes": ""},
     {"letter": "ढ", "english": "ḍha", "ipa": "ɖʱə", "name": "", "notes": ""},
-    {"letter": "ण", "english": "ṇa", "ipa": "ɳə", "name": "", "notes": ""},
+    {"letter": "ण", "english": "ṇa", "ipa": "ɳə", "name": "", "notes": "Supposedly becomes the flap [ɽ̃] when between vowels or at the end of a word (e.g., <b>प्रणाम</b> should thus be [pɾəɽ̃aːm] though Wiktionary shows [pɾɐ.ɳä̃ːm] so I am skeptical of this fact"},
 
-    {"letter": "त", "english": "ta", "ipa": "t̪ə", "name": "", "notes": "Non-retroflex d and t are dental. English 'd' and 't' aren't in Hindi."},
-    {"letter": "थ", "english": "tha", "ipa": "t̪ʰə", "name": "", "notes": "Non-retroflex d and t are dental. English 'd' and 't' aren't in Hindi."},
-    {"letter": "द", "english": "da", "ipa": "d̪ə", "name": "", "notes": "Non-retroflex d and t are dental. English 'd' and 't' aren't in Hindi."},
-    {"letter": "ध", "english": "dha", "ipa": "d̪ʱə", "name": "", "notes": "Non-retroflex d and t are dental. English 'd' and 't' aren't in Hindi."},
+    {"letter": "त", "english": "ta", "ipa": "t̪ə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
+    {"letter": "थ", "english": "tha", "ipa": "t̪ʰə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
+    {"letter": "द", "english": "da", "ipa": "d̪ə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
+    {"letter": "ध", "english": "dha", "ipa": "d̪ʱə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
     {"letter": "न", "english": "na", "ipa": "nə", "name": "", "notes": ""},
 
     {"letter": "प", "english": "pa", "ipa": "pə", "name": "", "notes": ""},
@@ -59,8 +61,8 @@
     {"letter": "ल", "english": "la", "ipa": "lə", "name": "", "notes": ""},
     {"letter": "व", "english": "va", "ipa": "ʋə", "name": "", "notes": ""},
 
-    {"letter": "श", "english": "sha", "ipa": "ʃə", "name": "", "notes": ""},
-    {"letter": "ष", "english": "ṣa", "ipa": "ʂə", "name": "", "notes": "Mostly in Sanskrit loanwords."},
+    {"letter": "श", "english": "śa", "ipa": "ʃə", "name": "", "notes": "Realised as [ʃ] in modern speech though is historically palatal (closer to [ɕ])."},
+    {"letter": "ष", "english": "ṣa", "ipa": "ʂə, ʃə", "name": "", "notes": "'Supposed' to be retroflex [ʂ] though is phonetically realised near identically to <b>श</b> ([ʃə]). E.g., <b>वर्षा</b> (/ʋəɾ.ʂɑː/) is realised as [ʋɐɾ.ʃäː] in modern speech."},
     {"letter": "स", "english": "sa", "ipa": "sə", "name": "", "notes": ""},
     {"letter": "ह", "english": "ha", "ipa": "ɦə", "name": "", "notes": ""}
   ]
