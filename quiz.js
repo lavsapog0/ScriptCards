@@ -5,6 +5,7 @@ const groupSize = Math.max(1, parseInt(params.get("n")) || 10); // default 10
 let pool = [];
 let group = [];
 let start = 0;
+let groupStart = 0;
 let cards = [];
 let missed = [];
 let current = 0;
@@ -21,6 +22,7 @@ fetch(`data/${script}.json`)
   });
 
 function nextGroup() {
+  groupStart = start;
   group = pool.slice(start, start + groupSize);
   start += groupSize;
   startGroup();
@@ -45,7 +47,7 @@ function shuffle(list) {
 function showCard() {
   const c = cards[current];
   document.getElementById("counter").textContent = 
-    `${current + 1} / ${cards.length}  (total ${start - group.length} / ${pool.length} learned)`
+    `${current + 1} / ${cards.length}  (total ${groupStart} / ${pool.length} learned)`
   document.getElementById("letter").textContent = c.letter;
   document.getElementById("english").textContent = c.english;
   document.getElementById("ipa").textContent = "/" + c.ipa + "/";
@@ -70,12 +72,16 @@ function nextCard(knewIt) {
 
   if (current == cards.length) {
     if (missed.length == 0) {
+      if (start >= pool.length) {
+        finish(); // finished learning last group - go to 'Completed' screen
+        return;
+      }
       hideQuiz();
       document.getElementById("total").textContent = start + " / " + pool.length;
       document.getElementById("groupDone").style.display = "block";
       return;
     }
-    // go again with only the ones you didn't know
+    // repeat using  only the ones they didn't know
     cards = shuffle(missed);
     document.getElementById("missedCount").textContent = missed.length;
     missed = [];
@@ -103,6 +109,7 @@ function showQuiz() {
 
 function finish() {
   hideQuiz();
+  document.getElementById("groupSizeRow").style.display = "none";
   document.getElementById("done").style.display = "block";
 }
 
@@ -118,6 +125,13 @@ document.getElementById("dontKnow").onclick = function () { nextCard(false); };
 document.addEventListener("keydown", function (e) {
   if (current >= cards.length || cards.length == 0) return;
   if (document.getElementById("review").style.display == "block") return;
+  if (e.target.tagName == "INPUT") return;
+  if (e.key == " " || e.code == "Space") {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur(); // bug fix - stop a focused button also firing
+    flip();
+    return;
+  }
   if (e.key == "ArrowRight") nextCard(true);
   if (e.key == "ArrowLeft") nextCard(false);
 });

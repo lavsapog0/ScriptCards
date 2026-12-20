@@ -42,7 +42,7 @@
     {"letter": "ठ", "english": "ṭha", "ipa": "ʈʰə", "name": "", "notes": ""},
     {"letter": "ड", "english": "ḍa", "ipa": "ɖə", "name": "", "notes": ""},
     {"letter": "ढ", "english": "ḍha", "ipa": "ɖʱə", "name": "", "notes": ""},
-    {"letter": "ण", "english": "ṇa", "ipa": "ɳə", "name": "", "notes": "Supposedly becomes the flap [ɽ̃] when between vowels or at the end of a word (e.g., <b>प्रणाम</b> should thus be [pɾəɽ̃aːm] though Wiktionary shows [pɾɐ.ɳä̃ːm] so I am skeptical of this fact"},
+    {"letter": "ण", "english": "ṇa", "ipa": "ɳə", "name": "", "notes": "Supposedly becomes the flap [ɽ̃] when between vowels or at the end of a word (e.g., प्रणाम should thus be [pɾəɽ̃aːm] though Wiktionary shows [pɾɐ.ɳä̃ːm] so I am skeptical of this fact"},
 
     {"letter": "त", "english": "ta", "ipa": "t̪ə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
     {"letter": "थ", "english": "tha", "ipa": "t̪ʰə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
@@ -62,7 +62,7 @@
     {"letter": "व", "english": "va", "ipa": "ʋə", "name": "", "notes": ""},
 
     {"letter": "श", "english": "śa", "ipa": "ʃə", "name": "", "notes": "Realised as [ʃ] in modern speech though is historically palatal (closer to [ɕ])."},
-    {"letter": "ष", "english": "ṣa", "ipa": "ʂə, ʃə", "name": "", "notes": "'Supposed' to be retroflex [ʂ] though is phonetically realised near identically to <b>श</b> ([ʃə]). E.g., <b>वर्षा</b> (/ʋəɾ.ʂɑː/) is realised as [ʋɐɾ.ʃäː] in modern speech."},
+    {"letter": "ष", "english": "ṣa", "ipa": "ʂə, ʃə", "name": "", "notes": "'Supposed' to be retroflex [ʂ] though is phonetically realised near identically to श ([ʃə]). E.g., वर्षा (/ʋəɾ.ʂɑː/) is realised as [ʋɐɾ.ʃäː] in modern speech."},
     {"letter": "स", "english": "sa", "ipa": "sə", "name": "", "notes": ""},
     {"letter": "ह", "english": "ha", "ipa": "ɦə", "name": "", "notes": ""}
   ]
