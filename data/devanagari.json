@@ -13,7 +13,7 @@
     "To clarify, the implicit \"a\" in Dēvanāgarī letters is realised as a schwa (/ə/) in Hindi and the aforementioned process whereby a consonant's inherent \"a\" gets dropped is most commonly referred to as <i>schwa deletion</i>. Supposedly (according to Wiktionary), the schwa used is phonetically [ɐ], though I less commnonly found it transcribed as such.",
     "<i>Romanagari</i> (Romanisation + Dēvanāgarī) is the name given to the standards by which to transliterate Hindi into Latin letters. These notes follow the <i>ISO 15919</i> standard."
   ],
-  "cards": [
+  "cards": [ 
     {"letter": "अ", "english": "a", "ipa": "ə", "name": "", "notes": ""},
     {"letter": "आ", "english": "ā", "ipa": "aː", "name": "", "notes": "Matra: ा (e.g., का)"},
     {"letter": "इ", "english": "i", "ipa": "ɪ, i", "name": "", "notes": "Matra: ि (e.g., कि)"},
@@ -48,7 +48,7 @@
     {"letter": "थ", "english": "tha", "ipa": "t̪ʰə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
     {"letter": "द", "english": "da", "ipa": "d̪ə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
     {"letter": "ध", "english": "dha", "ipa": "d̪ʱə", "name": "", "notes": "Non-retroflex d and t sounds are dental. I.e., true English /d/ and /t/ aren't in Hindi."},
-    {"letter": "न", "english": "na", "ipa": "nə", "name": "", "notes": ""},
+    {"letter": "न", "english": "na", "ipa": "n̪ə", "name": "", "notes": "Like how d and t are dental in Hindi, so is n. Other alveolar conosnants like s and l are, however, non-dental."},
 
     {"letter": "प", "english": "pa", "ipa": "pə", "name": "", "notes": ""},
     {"letter": "फ", "english": "pha", "ipa": "pʰə", "name": "", "notes": ""},
@@ -64,6 +64,9 @@
     {"letter": "श", "english": "śa", "ipa": "ʃə", "name": "", "notes": "Realised as [ʃ] in modern speech though is historically palatal (closer to [ɕ])."},
     {"letter": "ष", "english": "ṣa", "ipa": "ʂə, ʃə", "name": "", "notes": "'Supposed' to be retroflex [ʂ] though is phonetically realised near identically to श ([ʃə]). E.g., वर्षा (/ʋəɾ.ʂɑː/) is realised as [ʋɐɾ.ʃäː] in modern speech."},
     {"letter": "स", "english": "sa", "ipa": "sə", "name": "", "notes": ""},
-    {"letter": "ह", "english": "ha", "ipa": "ɦə", "name": "", "notes": ""}
+    {"letter": "ह", "english": "ha", "ipa": "ɦə", "name": "", "notes": ""},
+    {"letter": "ँ", "english": "◌̃", "ipa": "◌̃", "name": "Chandrabindu (moon dot)", "notes": "Makes vowels nasalised. E.g., माँ is [mä̃ː] (mā̃; mother). What nasalisation means is: when saying consonants like /n/, your nasal cavity is open (air only comes out your nose) and when saying vowels it is closed (air only comes out your mouth). To make a vowel 'nasal' is to allow air out both the oral and nasal cavity. Note that the Anusvara (ं) sometimes replaces the moon dot though it does the same thing."},
+    {"letter": "ं", "english": "◌̃, ṅ, ñ, ṇ, n, m (e.g., घंटा is ghaṇṭā) ", "ipa": "◌̃, ŋ, ɲ, ɳ, n̪, m", "name": "Anusvara (aka Bindu or 'dot')", "notes": "Can be identical to Chandrabindu (ँ; vowel nasalisation), particularly when a matra occupies the space above a consonant (e.g., मैंँ (maĩ; IPA: [mɛ̃ː]) features ै and ँ, thus the moon dot becomes a dot: मैं). The second and 'intended' use of the Anusvara is to indicate a homorganic nasal consonant (i.e., a nasal matching the consonant thereafter is inserted. E.g., अंक ('number') consists of अ (a) and क (k). The Anusvara makes it aṅk (IPA: /əŋk/; though more precisely [ɐ̃ŋk])"},
+    {"letter": "।", "english": ".", "ipa": "", "name": "danda (aka purna viram)", "notes": "Equivalent to English period (.). Note that Hindi shares other punctuation with English. I.e.: , ; : ? ! “ ” are used. Also note that । is sometimes doubled into ॥ for things like religious texts, poems, etc."}
   ]
 }

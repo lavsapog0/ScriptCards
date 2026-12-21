@@ -50,7 +50,7 @@ function showCard() {
     `${current + 1} / ${cards.length}  (total ${groupStart} / ${pool.length} learned)`
   document.getElementById("letter").textContent = c.letter;
   document.getElementById("english").textContent = c.english;
-  document.getElementById("ipa").textContent = "/" + c.ipa + "/";
+  document.getElementById("ipa").textContent = c.ipa != ""? `/${c.ipa}/` : "No IPA";
   document.getElementById("name").textContent = c.name;
   document.getElementById("notes").textContent = c.notes;
   answer.style.display = "none";
