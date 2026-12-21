@@ -11,7 +11,9 @@
     "Hindi drops a consonant's inherent \"a\" sound in many contexts. The most common of which is when ending a word (e.g., <b>नमक</b> is \"namak\" meaning salt, not \"namaka\"). Sometimes it is dropped in the middle of words such as <b>देवनागरी</b> which is \"dēvnāgrī\" as opposed to \"dēvanāgarī\".",
     "There is another 'vowel', <b>ऋ</b> (matra: <b>ृ</b>), that was used in Sanskrit (an ancient language from which Hindi and Dēvanāgarī originate) that sounded like an \"r\" though it is most commonly pronounced as \"ri\" in Hindi (e.g., <b>कृपा</b> is kripā. It features <b>कृ</b> which is \"k\" with the <b>ृ</b> matra)",
     "To clarify, the implicit \"a\" in Dēvanāgarī letters is realised as a schwa (/ə/) in Hindi and the aforementioned process whereby a consonant's inherent \"a\" gets dropped is most commonly referred to as <i>schwa deletion</i>. Supposedly (according to Wiktionary), the schwa used is phonetically [ɐ], though I less commnonly found it transcribed as such.",
-    "<i>Romanagari</i> (Romanisation + Dēvanāgarī) is the name given to the standards by which to transliterate Hindi into Latin letters. These notes follow the <i>ISO 15919</i> standard."
+    "<i>Romanagari</i> (Romanisation + Dēvanāgarī) is the name given to the standards by which to transliterate Hindi into Latin letters. These notes follow the <i>ISO 15919</i> standard.",
+    "Sorry if some cards and passages get too technical; sometimes I write with the uninitiated in mind while other times I'm more writing for myself or dumping what I learned... lol.",
+    "I must note that 'ligatures' (aka conosonant conjuncts) appear commonly in Hindi/Devanagari and are where multiple consonants get combined into a single symbol and, in which case, are pronounced without an implicit \"a\". For example, <b>स्</b> and <b>त</b> become <b>स्त</b> (sta) as opposed to <b>सत</b> (which would be read (sata or sat). Note that the aforementioned Virama (<b>्</b>) appears below <b>स्</b>."
   ],
   "cards": [ 
     {"letter": "अ", "english": "a", "ipa": "ə", "name": "", "notes": ""},
