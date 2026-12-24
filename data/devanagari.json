@@ -13,7 +13,7 @@
     "I must note that 'ligatures' (aka conosonant conjuncts) appear commonly in Hindi/Devanagari and are where multiple consonants get combined into a single symbol and, in which case, are pronounced without an implicit \"a\". For example, <b>स्</b> and <b>त</b> become <b>स्त</b> (sta) as opposed to <b>सत</b> (which would be read (sata or sat). Note that the aforementioned Virama (<b>्</b>) appears below <b>स्</b>.",
     "To clarify, the implicit \"a\" in Dēvanāgarī letters is realised as a schwa (/ə/) in Hindi and the aforementioned process whereby a consonant's inherent \"a\" gets dropped is most commonly referred to as <i>schwa deletion</i>. Supposedly (according to Wiktionary), the schwa used is phonetically [ɐ], though I just use /ə/ in my notes.",
     "<i>Romanagari</i> (Romanisation + Dēvanāgarī) is the name given to the standards by which to transliterate Hindi into Latin letters. These notes follow the <i>ISO 15919</i> standard.",
-    "Sorry if some cards and passages get too technical; sometimes I write with everyday speech as if I am teaching while other times I'm dumping what I learned without much consideration..",
+    "Sorry if some cards and passages get too technical; sometimes I write with everyday speech as if I am teaching while other times I'm dumping what I learned without much consideration.."
   ],
   "cards": [ 
     {"letter": "अ", "english": "a", "ipa": "ə", "name": "", "notes": ""},
