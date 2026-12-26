@@ -1,46 +1,67 @@
+/* excessive comments to aid my css learning*/
 
 body {
   font-family: Arial, sans-serif;
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 20px;
-  text-align: center;
+  color: #8dd7a6; /* font color */
   background-color: #76406b;
-  color: #8dd7a6;
+  max-width: 800px;
+  padding: 20px;
+  
+  /* center elements in the body */
+  margin: 0 auto;
+  text-align: center;
 }
 
-h1 { font-size: 36px; }
-a { color: #dce4ff; }
+.scriptnotes-title {
+  font-size: 50px;
+  margin-top: 0px;
+  color: #49c2ff;
+}
+.scriptnotes-tagline {
+  font-size: 16px;
+  color: #c2ebff;
+  margin-top: -30px; /* more negative = closer */
+  margin-bottom: 50px; /* more negative = closer */
+}
+
+
+h2 {
+  font-size: 30px; 
+}
+a { /* links */
+  color: #dce4ff; 
+}
 
 ul {
-  list-style: none;
-  padding: 0;
-}
-li {
-  background-color: #fffdf5;
-  border-radius: 10px;
-  margin: 12px 0;
-  padding: 18px;
+  list-style: none; /* remove bullet points */
+  padding: 0; /* i believe lists are right-padded by default so as to not be flush with other text so this removes it */
 }
 
-li a {
+li {
+  background-color: #fffdf5; /* offwhite looks best */
+  border-radius: 10px; /* round edged */
+  margin: 12px 0; /* 12px spacing between list elements  */
+  padding: 18px; /* 18px spacing between text and border */
+}
+
+li a { /* for <a> (links) nested inside <li> (list) */
   color: #83124b;
   font-size: 24px;
   font-weight: bold;
-  text-decoration: none;
+  text-decoration: none; /* remove link underlining */
 }
 
-.text {
+.introduction {
   background-color: #fffdf5;
-  color: #333333;
+  color: #000000;
   border-radius: 12px;
-  padding: 20px 25px;
-  margin-bottom: 25px;
+  padding: 20px 25px;  /* space between border and inner-text */
+  margin-bottom: 70px; /* spacing below introduction so "start learning" button fits cleanly when scorlled to bottom  */
   text-align: left;
-  line-height: 1.6;
+  line-height: 1.6; /* spacing between newlines. default makes it look to content heavy */
 }
 
-button, a.button {
+button, a.button { /* for <button> and <a> (links) 'posing' as buttons via <a class="button */
   width: 220px;
   height: 55px;
   box-sizing: border-box;
@@ -55,14 +76,42 @@ button, a.button {
   text-align: center;
   cursor: pointer;
   background-color: #f3fa9a;
-  border: 1px solid #f3fa9a;
+}
+
+/* make "start learning" button stick to bottom */
+.start-learning {
+  position: fixed;
+  bottom: 20px;
+  transform: translateX(-50%); /* shift to the left by half its width. not sure why but it fixes an offsetting issue */
+
+  /* x,y,blur,spread,color black w/ alpha = 0x7f  */
+  box-shadow: 0px 0px 10px 0px #0000007f;
+  border: 1px solid #b5bc71; 
+}
+
+/* script example inside the introduction */
+.translation {
+  margin-top: -20px;
+  text-align: center;
+}
+
+.example {
+  text-align: center;
+  margin-top: -10px;
+}
+
+.romanisation {
+  text-align: center;
+  color: gray;
+  font-size: smaller;
+  margin-top: -20px;
 }
 
 #card {
   background-color: #fffdf5;
   color: #333333;
-  border-radius: 20px;
-  padding: 20px;
+  border-radius: 20px; /* rounded edges */
+  padding: 20px; 
   min-height: 320px;
   cursor: pointer;
 }
@@ -101,4 +150,10 @@ button, a.button {
 
 #review, #done, #groupDone { /* hidden elements list*/
   display: none;
+}
+
+/* aria-current="page" indicates a currently selected item but not visually so we must style it ourself */
+nav a[aria-current="page"] {
+  color: #f3fa9a;
+  font-weight: bold;
 }

@@ -3,11 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quiz</title>
+  <title>Quiz | ScriptNotes</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <p><a id="back" href="index.html">Return to introduction</a></p>
+
+  <header>
+    <nav>
+      <a href="./">Home</a> |
+      <a href="introduction/cyrillic/">Cyrillic</a> |
+      <a href="introduction/devanagari/">Devanagari</a>
+    </nav>
+    <hr>
+  </header>
+
   <p id="counter">Loading...</p>
 
   <p id="groupSizeRow">Learn in groups of: <input id="n" type="number" min="1" style="width:4em"></p>
@@ -41,8 +50,9 @@
 
   <div id="done">
     <h2>Completed!</h2>
+    <!-- refresh page to reload quiz -->
     <button onclick="location.reload()">Start again</button>
-    <a class="button" href="index.html">Return</a>
+    <a class="button" href="./">Return</a>
   </div>
 
   <script src="quiz.js"></script>

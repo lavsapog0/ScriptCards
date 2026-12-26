@@ -1,20 +1,5 @@
 {
   "title": "Dēvanāgarī",
-  "intro": [
-    "This script (with a focus on Hindi) writes words as consonants sharing a long horizontal bar with vowels indicated by a marker on the consonant (<b>ा</b>, <b>ि</b>, <b>ी</b>, <b>ु</b>, <b>ू</b>, <b>ृ</b>, <b>े</b>, <b>ै</b>, <b>ो</b>, <b>ौ</b>).", 
-    "Example passage: <p style=\"text-align: center;margin-top: 20px;\">\"We are going for a walk on the beach this evening.\"</p>",
-    "<h3 style=\"text-align: center;\">हम आज शाम समुद्र किनारे टहलने जा रहे हैं।</h3>",
-    "<p style=\"text-align: center; color: gray;margin-top: -20px;\"><small>hum aaj sham samudra kinare tahalne ja rahe han.</p>",
-    "Every consonant has an implicit \"a\" sound (e.g., <b>क</b> represents the syllable \"ka\", not just \"k\"). To change the consonant's vowel from \"a\", a sign is added to the letter (e.g., <b>का</b> is \"kā\", <b>के</b> is \"ke\", etc). This sign is called a <i>matra</i>.",
-    "Vowels on their own (without a consonant) have their own letter forms. This occurs when a word starts with a vowel or when a vowel follows another vowel). For example, <b>अ</b> is short \"a\", <b>ए</b> is \"e\", and <b>इ</b> is short \"i\". Some vowel letters look like another vowel letter but modified. For example, <b>आ</b> is long \"ā\", <b>ऐ</b> is \"ai\", and <b>ई</b> is long \"ī\". Additionally, as you may have noticed, many vowels have a short and long form.",
-    "Conversely, to write a consonant without a vowel sound, a <b>्</b> sign called a <i>virama</i> (aka <i>halant</i>) is added (e.g., <b>क्</b> is just \"k\") though this sign isn't very common.", 
-    "Hindi drops a consonant's inherent \"a\" sound in many contexts. The most common of which is when ending a word (e.g., <b>नमक</b> is \"namak\" meaning salt, not \"namaka\"). Sometimes it is dropped in the middle of words such as <b>देवनागरी</b> which is \"dēvnāgrī\" as opposed to \"dēvanāgarī\".",
-    "There is another 'vowel', <b>ऋ</b> (matra: <b>ृ</b>), that was used in Sanskrit (an ancient language from which Hindi and Dēvanāgarī originate) that sounded like an \"r\" though it is most commonly pronounced as \"ri\" in Hindi (e.g., <b>कृपा</b> is kripā. It features <b>कृ</b> which is \"k\" with the <b>ृ</b> matra)",
-    "I must note that 'ligatures' (aka conosonant conjuncts) appear commonly in Hindi/Devanagari and are where multiple consonants get combined into a single symbol and, in which case, are pronounced without an implicit \"a\". For example, <b>स्</b> and <b>त</b> become <b>स्त</b> (sta) as opposed to <b>सत</b> (which would be read (sata or sat). Note that the aforementioned Virama (<b>्</b>) appears below <b>स्</b>.",
-    "To clarify, the implicit \"a\" in Dēvanāgarī letters is realised as a schwa (/ə/) in Hindi and the aforementioned process whereby a consonant's inherent \"a\" gets dropped is most commonly referred to as <i>schwa deletion</i>. Supposedly (according to Wiktionary), the schwa used is phonetically [ɐ], though I just use /ə/ in my notes.",
-    "<i>Romanagari</i> (Romanisation + Dēvanāgarī) is the name given to the standards by which to transliterate Hindi into Latin letters. These notes follow the <i>ISO 15919</i> standard.",
-    "Sorry if some cards and passages get too technical; sometimes I write with everyday speech as if I am teaching while other times I'm dumping what I learned without much consideration.."
-  ],
   "cards": [ 
     {"letter": "अ", "english": "a", "ipa": "ə", "name": "", "notes": ""},
     {"letter": "आ", "english": "ā", "ipa": "aː", "name": "", "notes": "Matra: ा (e.g., का)"},

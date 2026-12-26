@@ -1,8 +1,5 @@
 {
   "title": "Cyrillic",
-  "intro": [
-    "<b>TODO</b>"
-  ],
   "cards": [
     {"letter":"А а","english":"a","ipa":"a","name":"a","notes":""},
     {"letter":"Б б","english":"b","ipa":"b","name":"be","notes":""},

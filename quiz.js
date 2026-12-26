@@ -12,8 +12,6 @@ let current = 0;
 const card = document.getElementById("card");
 const answer = document.getElementById("answer");
 
-document.getElementById("back").href = "intro.html?script=" + script;
-
 fetch(`data/${script}.json`)
   .then(function (response) { return response.json(); })
   .then(function (data) {
@@ -34,20 +32,20 @@ function startGroup() {
   showCard();
 }
 
+// javascript has no built-in array shuffle. 
+// this function is Fisher-Yates algo and ensures a fair shuffle distribution
+// for each index, get a random index smaller than it and swap them. It does this starting at the final element and ending at the first.
 function shuffle(list) {
   for (let i = list.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    const temp = list[i];
-    list[i] = list[j];
-    list[j] = temp;
+    [list[i], list[j]] = [list[j], list[i]];
   }
   return list;
 }
 
 function showCard() {
   const c = cards[current];
-  document.getElementById("counter").textContent = 
-    `${current + 1} / ${cards.length}  (total ${groupStart} / ${pool.length} learned)`
+  document.getElementById("counter").textContent = `${current + 1} / ${cards.length}  (total ${groupStart} / ${pool.length} learned)`
   document.getElementById("letter").textContent = c.letter;
   document.getElementById("english").textContent = c.english;
   document.getElementById("ipa").textContent = c.ipa != ""? `/${c.ipa}/` : "No IPA";
@@ -56,12 +54,8 @@ function showCard() {
   answer.style.display = "none";
 }
 
-function flip() {
-  if (answer.style.display == "block") {
-    answer.style.display = "none";
-  } else {
-    answer.style.display = "block";
-  }
+function flipCard() {
+  answer.style.display = answer.style.display == "none" ? "block" : "none";
 }
 
 function nextCard(knewIt) {
@@ -76,9 +70,10 @@ function nextCard(knewIt) {
         finish(); // finished learning last group - go to 'Completed' screen
         return;
       }
-      hideQuiz();
-      document.getElementById("total").textContent = start + " / " + pool.length;
+      quizVisible(false);
+      document.getElementById("total").textContent = `${start}/${pool.length}`;
       document.getElementById("groupDone").style.display = "block";
+      document.getElementById("nextGroup").focus(); // so when user presses enter/space, it selects this by default
       return;
     }
     // repeat using  only the ones they didn't know
@@ -86,50 +81,48 @@ function nextCard(knewIt) {
     document.getElementById("missedCount").textContent = missed.length;
     missed = [];
     current = 0;
-    hideQuiz();
+    quizVisible(false);
     document.getElementById("review").style.display = "block";
+    document.getElementById("continue").focus(); // so when user presses enter/space, it selects this by default
     return;
   }
   showCard();
 }
 
-function hideQuiz() {
-  card.style.display = "none";
-  document.getElementById("buttons").style.display = "none";
-  document.getElementById("help").style.display = "none";
-  document.getElementById("counter").style.display = "none";
-}
-
-function showQuiz() {
-  card.style.display = "block";
-  document.getElementById("buttons").style.display = "block";
-  document.getElementById("help").style.display = "block";
-  document.getElementById("counter").style.display = "block";
+function quizVisible(visible) {
+  const display = visible ? "block" : "none";
+  card.style.display = display;
+  document.getElementById("buttons").style.display = display;
+  document.getElementById("help").style.display = display;
+  document.getElementById("counter").style.display = display;
+  document.getElementById("groupSizeRow").style.display = display;
 }
 
 function finish() {
-  hideQuiz();
-  document.getElementById("groupSizeRow").style.display = "none";
+  quizVisible(false);
   document.getElementById("done").style.display = "block";
+  document.querySelector("#done button").focus(); // so when user presses enter/space, it selects this by default
 }
 
-card.onclick = flip;
+card.onclick = flipCard;
+
 document.getElementById("continue").onclick = function () {
   document.getElementById("review").style.display = "none";
-  showQuiz();
+  quizVisible(true);;
   showCard();
 };
+
 document.getElementById("know").onclick = function () { nextCard(true); };
 document.getElementById("dontKnow").onclick = function () { nextCard(false); };
 
 document.addEventListener("keydown", function (e) {
-  if (current >= cards.length || cards.length == 0) return;
+  if (current >= cards.length) return;
   if (document.getElementById("review").style.display == "block") return;
   if (e.target.tagName == "INPUT") return;
-  if (e.key == " " || e.code == "Space") {
-    e.preventDefault();
-    if (document.activeElement) document.activeElement.blur(); // bug fix - stop a focused button also firing
-    flip();
+  if (e.key == " ") {
+    e.preventDefault(); // stop default page space behaviour like scrolling
+    document.activeElement.blur(); // also, pressing a button focuses it and pressing space fires a focused button. in testing, pressing space while a button was focused didnt activate it (presumably e.preventDefault(); stops this) though i will keep it just in case 
+    flipCard();
     return;
   }
   if (e.key == "ArrowRight") nextCard(true);
@@ -145,15 +138,11 @@ document.getElementById("n").onchange = function () {
 
 document.getElementById("repeat").onclick = function () {
   document.getElementById("groupDone").style.display = "none";
-  showQuiz();
+  quizVisible(true);
   startGroup();
 };
 document.getElementById("nextGroup").onclick = function () {
   document.getElementById("groupDone").style.display = "none";
-  if (start >= pool.length) {
-    finish();
-  } else {
-    showQuiz();
-    nextGroup();
-  }
+  quizVisible(true);
+  nextGroup();
 };
